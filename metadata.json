@@ -1,0 +1,5 @@
+{
+  "name": "ResearchStats AI",
+  "description": "An intelligent research statistics toolkit helping researchers design experiments, determine sample sizes, analyze data, and visualize results.",
+  "requestFramePermissions": []
+}
